@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Build and packaging
+build/
+dist/
+releases/
+*.spec.bak
+*.exe
+*.zip
+*.msi
+
+# Local app/runtime data
+macro.json
+macro_data/
+_remote_probe/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
